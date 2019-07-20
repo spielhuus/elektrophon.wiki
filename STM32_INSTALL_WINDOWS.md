@@ -8,7 +8,7 @@
    You must then create a new update site, to be able to install System Workbench for STM32 - Bare Metal Edition:
 
    * You should click on “Add:”
-   * Then give a name to the update site (System Workbench for STM32 - Bare Machine edition) and set the location to http://ac6-tools.com/Eclipse-updates/org.openstm32.system-workbench.update-site-v2Question
+   * Then give a name to the update site (System Workbench for STM32 - Bare Machine edition) and set the location to http://ac6-tools.com/Eclipse-updates/org.openstm32.system-workbench.update-site-v2
    * Then click “OK” to create the update site
 
 * [STSW-LINK009](https://www.st.com/en/development-tools/stsw-link009.html) This USB driver (STSW-LINK009) is for ST-LINK/V2 and ST-LINK/V2-1 boards and derivatives (STM32 discovery boards, STM32 evaluation boards, STM32 Nucleo boards).
