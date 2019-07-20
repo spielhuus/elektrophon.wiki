@@ -1,3 +1,3 @@
 Welcome to the elektrophon wiki!
 
-Install the STM32 Blue Pill Development Environment [stm32 install]
+[Install the STM32 Blue Pill Development Environment](https://github.com/spielhuus/elektrophon/wiki/STM32_INSTALL_WINDOWS)
