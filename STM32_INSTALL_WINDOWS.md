@@ -11,6 +11,6 @@
    * Then give a name to the update site (System Workbench for STM32 - Bare Machine edition) and set the location to http://ac6-tools.com/Eclipse-updates/org.openstm32.system-workbench.update-site-v2Question
    * Then click “OK” to create the update site
 
-* [STSW-LINK009](https://www.st.com/en/development-tools/stsw-link009.html)
-* [ST-LINK-SERVER](https://www.st.com/en/development-tools/st-link-server.html)
-* [STSW-LINK004](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-programmers/stsw-link004.html)
+* [STSW-LINK009](https://www.st.com/en/development-tools/stsw-link009.html) This USB driver (STSW-LINK009) is for ST-LINK/V2 and ST-LINK/V2-1 boards and derivatives (STM32 discovery boards, STM32 evaluation boards, STM32 Nucleo boards).
+* [ST-LINK-SERVER](https://www.st.com/en/development-tools/st-link-server.html) The ST-LINK server is an application to share the debug interface of a single ST-LINK board among several host applications, typically a debugging tool and a monitoring tool. Of course, two debugging tools cannot simultaneously control the same target, but both may have access to it, if appropriate connection settings are chosen.
+* [STSW-LINK004](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-programmers/stsw-link004.html) STM32 ST-LINK Utility (STSW-LINK004) is a full-featured software interface for programming STM32 microcontrollers.
