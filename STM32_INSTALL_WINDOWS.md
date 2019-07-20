@@ -1,6 +1,6 @@
-#Installation of the development environment for Windows
+# Installation of the development environment for Windows
 
-##Required Software 
+## Required Software 
 
 * [CubeMX](https://www.st.com/en/development-tools/stm32cubemx.html)
 * [Eclipse IDE](https://www.eclipse.org/downloads/) Install the Eclipse IDE for C/C++ Developers
