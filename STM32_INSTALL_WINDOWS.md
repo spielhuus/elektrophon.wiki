@@ -2,6 +2,25 @@
 
 on linux the arm compiler has to be installed. 
 
+## install the ARM compiler
+
+The gcc compiler contains tools for compiling, linking and building building code for MCU. Install these three packeges:
+
+* gcc-arm-none-eabi
+* binutils-arm-none-eabi
+* libnewlib-arm-none-eabi
+
+
+## archlinux
+
+`
+sudo pacman -Sy community/arm-none-eabi-binutils community/arm-none-eabi-gcc community/arm-none-eabi-gdb community/arm-none-eabi-newlib
+`
+debian/ubuntu
+
+`sudo apt-get install gcc-arm-none-eabi binutils-arm-none-eabi libnewlib-arm-none-eabi`
+
+
 * []()
 * []()
 * []()
