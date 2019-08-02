@@ -1,6 +1,14 @@
-# Installation of the development environment for Windows
+# Prepare Linux Host
 
-## Required Software 
+on linux the arm compiler has to be installed. 
+
+* []()
+* []()
+* []()
+
+# Prepare Windows Host
+
+# Install Software 
 
 * [STM32CubeMX](https://www.st.com/en/development-tools/stm32cubemx.html) is a graphical tool that allows a very easy configuration of STM32 microcontrollers and microprocessors.
 
