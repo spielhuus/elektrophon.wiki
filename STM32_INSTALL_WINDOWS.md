@@ -1,8 +1,8 @@
-# Prepare Linux Host
+## Prepare Linux Host
 
 on linux the arm compiler has to be installed. 
 
-## install the ARM compiler
+### install the ARM compiler
 
 The gcc compiler contains tools for compiling, linking and building building code for MCU. Install these three packeges:
 
@@ -10,8 +10,7 @@ The gcc compiler contains tools for compiling, linking and building building cod
 * binutils-arm-none-eabi
 * libnewlib-arm-none-eabi
 
-
-## archlinux
+### archlinux
 
 `
 sudo pacman -Sy community/arm-none-eabi-binutils community/arm-none-eabi-gcc community/arm-none-eabi-gdb community/arm-none-eabi-newlib
@@ -25,9 +24,9 @@ debian/ubuntu
 * []()
 * []()
 
-# Prepare Windows Host
+## Prepare Windows Host
 
-# Install Software 
+## Install Software 
 
 * [STM32CubeMX](https://www.st.com/en/development-tools/stm32cubemx.html) is a graphical tool that allows a very easy configuration of STM32 microcontrollers and microprocessors.
 
