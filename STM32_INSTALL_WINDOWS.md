@@ -3,7 +3,9 @@
 ## Required Software 
 
 * [STM32CubeMX](https://www.st.com/en/development-tools/stm32cubemx.html) is a graphical tool that allows a very easy configuration of STM32 microcontrollers and microprocessors.
+
 * [Eclipse IDE](https://www.eclipse.org/downloads/) Install the Eclipse IDE for C/C++ Developers
+* [STM32CubeMx Eclipse plugin](https://my.st.com/content/my_st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-configurators-and-code-generators/stsw-stm32095.html) install the file with the eclipse software manager.
 
    You must then create a new update site, to be able to install System Workbench for STM32 - Bare Metal Edition:
 
