@@ -10,5 +10,5 @@ Welcome to the elektrophon wiki!
 
 ## Universal Serial Bus and Midi 
 
-* [Universal Serial Bus Device Class Definition for MIDI Devices \(Releas e 1.0\](https://www.usb.org/sites/default/files/midi10.pdf)
+* [Universal Serial Bus Device Class Definition for MIDI Devices \(Releas e 1.0\)](https://www.usb.org/sites/default/files/midi10.pdf)
 * [USB Made Simple](http://www.usbmadesimple.co.uk/index.html)
