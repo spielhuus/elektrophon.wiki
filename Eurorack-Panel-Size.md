@@ -3,7 +3,7 @@ Modular synthesizer are usualy mounted in a 19-inch rack. there are small differ
 
 Module sizes are in Units [U], where 1U is 1.75 inch. the elektrophon modules have a height of 3U:
 
-'1U = 1.75 inch = 1.75" = 44.45mm, 3U = 133.4 mm'
+`1U = 1.75 inch = 1.75" = 44.45mm, 3U = 133.4 mm`
 
 the width of the panels 
 
