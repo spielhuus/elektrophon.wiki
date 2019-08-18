@@ -2,7 +2,7 @@ Welcome to the elektrophon wiki!
 
 ## Construction Details
 
-[eurorack panel size](https://github.com/spielhuus/elektrophon/wiki/Eurorack%20Panel%20Size)
+[eurorack size](https://github.com/spielhuus/elektrophon/wiki/Eurorack-PCB-Size)
 
 ## install the required software for STM32 based modules
 
