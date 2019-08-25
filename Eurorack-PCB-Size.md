@@ -15,5 +15,5 @@ the width of the panels
 ## links
 
 * [19-inch rack](https://en.wikipedia.org/wiki/19-inch_rack)
-* [A-100 Construction Details](http://www.doepfer.de/a100_man/a100m_e.htm)
+*  Construction Details of the Doepfer [A-100](http://www.doepfer.de/a100_man/a100m_e.htm)
 * [svg2mod](https://github.com/mtl/svg2mod) python CLI tool to convert SVG files to kicad MOD files.
