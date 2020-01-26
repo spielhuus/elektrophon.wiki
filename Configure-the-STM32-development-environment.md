@@ -5,7 +5,7 @@ the development of the module firmware is only targeted for Linux. It would be p
 
 ## add the qemu stm32 targets
 
-'''
+```
 cd /mnt/c
 git clone https://github.com/beckus/qemu_stm32.git
 cd qemu_stm32
@@ -14,4 +14,4 @@ git submodule update --init pixman
 git submodule update --init dtc
 ./configure --enable-debug --target-list="arm-softmmu"
 make
-'''
+```
