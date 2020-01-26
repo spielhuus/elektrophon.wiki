@@ -6,7 +6,7 @@ the development of the module firmware is only targeted for Linux. It would be p
 ## add the qemu stm32 targets
 
 ```
-cd /mnt/c
+cd /tmp
 git clone https://github.com/beckus/qemu_stm32.git
 cd qemu_stm32
 sudo apt install libglib2.0-dev
