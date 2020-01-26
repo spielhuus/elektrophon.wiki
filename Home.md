@@ -6,7 +6,7 @@ Welcome to the elektrophon wiki!
 
 ## install the required software for STM32 based modules
 
-[Configure the STM32 development environment](https://github.com/spielhuus/elektrophon/Configure the STM32 development environment)
+[Configure the STM32 development environment](https://github.com/spielhuus/elektrophon/Configure_the_STM32 development_environment)
 
 [Install the STM32 Blue Pill Development Environment](https://github.com/spielhuus/elektrophon/wiki/STM32_INSTALL_WINDOWS)
 
